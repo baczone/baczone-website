@@ -1,0 +1,367 @@
+/* =====================================================================
+   teacher.css — بروفايل المدرس (teacher.html?id=)
+   الـ tabs / panels / sidebar / meters من components.css
+   ===================================================================== */
+
+/* ---------- Hero ---------- */
+.profile-hero {
+    display: grid;
+    grid-template-columns: 11rem minmax(0, 1fr);
+    gap: var(--space-4) var(--space-5);
+    margin-top: var(--space-3);
+    padding: var(--space-5);
+    background:
+        radial-gradient(50% 120% at 100% 0%, var(--color-secondary-faint), transparent 70%),
+        var(--color-surface-lowest);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-card);
+}
+
+.profile-hero__photo {
+    position: relative;
+    align-self: start;
+    aspect-ratio: 1;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-elevated);
+}
+
+.profile-hero__photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    object-fit: cover;
+    object-position: center 25%;
+}
+
+.profile-hero__verified {
+    position: absolute;
+    bottom: calc(-1 * var(--space-2));
+    left: 50%;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-pill);
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+    font-size: var(--text-label-sm);
+    font-weight: var(--weight-semibold);
+    white-space: nowrap;
+    transform: translateX(-50%);
+}
+
+.profile-hero__body {
+    display: grid;
+    align-content: start;
+    justify-items: start;
+    gap: var(--space-2);
+}
+
+.profile-hero__body h1 {
+    font-size: var(--text-headline-lg);
+    line-height: var(--leading-headline-lg);
+}
+
+.profile-hero__role {
+    color: var(--color-heading);
+    font-size: var(--text-label-lg);
+    font-weight: var(--weight-semibold);
+}
+
+.profile-hero__bio {
+    max-width: 44rem;
+    color: var(--color-text-muted);
+    font-size: var(--text-body-md);
+    line-height: var(--leading-body-md);
+}
+
+.profile-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-top: var(--space-2);
+}
+
+.profile-stats {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-3);
+    padding: var(--space-4);
+    border-radius: var(--radius-lg);
+    background-color: var(--color-surface-low);
+    text-align: center;
+}
+
+.profile-stats div {
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-stats dd {
+    order: -1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-1);
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: var(--text-headline-md);
+    line-height: 1.3;
+    color: var(--color-heading);
+}
+
+.profile-stats dt {
+    color: var(--color-text-muted);
+    font-size: var(--text-label-sm);
+    font-weight: var(--weight-semibold);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.profile-stats__star {
+    color: var(--color-star);
+    font-size: var(--icon-sm);
+    font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 20;
+}
+
+/* ---------- Tab content ---------- */
+
+.timeline {
+    display: grid;
+    gap: var(--space-3);
+    list-style: none;
+    padding: 0 0 0 var(--space-3);
+    border-left: 2px solid var(--color-secondary);
+}
+
+.timeline__item {
+    position: relative;
+    display: flex;
+    gap: var(--space-3);
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+    line-height: var(--leading-body-sm);
+}
+
+/* النقطة على الخط */
+.timeline__item::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    left: calc(-1 * var(--space-3) - 6px);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--color-primary);
+}
+
+.timeline__year {
+    flex-shrink: 0;
+    width: 3rem;
+    font-family: var(--font-serif);
+    font-size: var(--text-title-md);
+    color: var(--color-primary);
+}
+
+.timeline__item h3 {
+    font-family: var(--font-sans);
+    font-size: var(--text-label-lg);
+}
+
+.facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+}
+
+.facts div {
+    padding: var(--space-3);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface-low);
+}
+
+.facts dt {
+    color: var(--color-text-muted);
+    font-size: var(--text-label-sm);
+}
+
+.facts dd {
+    margin: 0;
+    color: var(--color-heading);
+    font-weight: var(--weight-semibold);
+}
+
+.grade-links {
+    display: grid;
+    gap: var(--space-2);
+    list-style: none;
+    padding: 0;
+}
+
+.grade-link {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-md);
+}
+
+.grade-link > .icon {
+    color: var(--color-primary);
+}
+
+.grade-link div {
+    display: grid;
+    flex: 1;
+    min-width: 10rem;
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+}
+
+.grade-link strong {
+    color: var(--color-heading);
+    font-size: var(--text-label-lg);
+}
+
+.grade-link--off {
+    opacity: 0.6;
+}
+
+/* ---------- Sidebar ---------- */
+.companion {
+    position: relative;
+    display: grid;
+    gap: var(--space-3);
+}
+
+.companion__badge {
+    position: absolute;
+    top: calc(-1 * var(--space-2));
+    right: var(--space-3);
+}
+
+.companion__head {
+    display: flex;
+    gap: var(--space-3);
+}
+
+.companion__cover {
+    flex-shrink: 0;
+    width: 4.5rem;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-elevated);
+}
+
+.companion__cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.companion__title {
+    margin-top: var(--space-1);
+    font-size: var(--text-title-lg);
+    line-height: var(--leading-title-lg);
+}
+
+.companion__title a:hover {
+    color: var(--color-primary);
+}
+
+.companion__meta,
+.companion__desc {
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+    line-height: var(--leading-body-sm);
+}
+
+.companion__price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    padding: var(--space-3);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface-low);
+}
+
+.panel__title .icon {
+    color: var(--color-primary);
+    vertical-align: -4px;
+}
+
+/* ---------- Courses + reviews ---------- */
+/* auto-fill مش auto-fit: لو المدرس عنده كورسين بس، الكروت تفضل بحجمها الطبيعي
+   بدل ما كل كارت ياخد نص الصفحة */
+.teacher-courses {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+}
+
+#courses .notice {
+    margin-bottom: var(--space-4);
+}
+
+.reviews-grid {
+    --card-min: 18rem;
+}
+
+.rating-summary {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-2) var(--space-4);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-lg);
+    background-color: var(--color-surface-lowest);
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+}
+
+.rating-summary strong {
+    display: block;
+    color: var(--color-heading);
+    font-family: var(--font-serif);
+    font-size: var(--text-title-lg);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+    .profile-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .profile-hero {
+        grid-template-columns: minmax(0, 1fr);
+        padding: var(--space-4) var(--space-3);
+    }
+
+    .profile-hero__photo {
+        width: 8rem;
+        margin-bottom: var(--space-2);
+    }
+
+    .profile-hero__actions .btn {
+        flex: 1 1 100%;
+    }
+
+    .profile-stats {
+        padding: var(--space-3);
+    }
+
+    .profile-stats dd {
+        font-size: var(--text-headline-sm);
+    }
+
+    .facts {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

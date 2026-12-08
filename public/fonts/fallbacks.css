@@ -1,0 +1,49 @@
+/* =====================================================================
+   fallbacks.css — مقاسات محسوبة من ملفات الخطوط — متعدّلش بإيدك
+   خط بديل (Arial / Times New Roman) بنفس مقاسات خطوط الموقع بالظبط،
+   فلما الخط الحقيقي يتحمّل (font-display: swap) الصفحة متتحركش (CLS = 0).
+   ===================================================================== */
+
+/* Plus Jakarta Sans — النص العادي (400–500) */
+@font-face {
+    font-family: "Plus Jakarta Sans Fallback";
+    src: local("Arial");
+    font-weight: 400 500;
+    size-adjust: 104.69%;
+    ascent-override: 99.15%;
+    descent-override: 21.21%;
+    line-gap-override: 0.00%;
+}
+
+/* Plus Jakarta Sans — العناوين الصغيرة والأزرار (600–700) */
+@font-face {
+    font-family: "Plus Jakarta Sans Fallback";
+    src: local("Arial Bold");
+    font-weight: 600 700;
+    size-adjust: 98.99%;
+    ascent-override: 104.86%;
+    descent-override: 22.43%;
+    line-gap-override: 0.00%;
+}
+
+/* Newsreader — العناوين (500) */
+@font-face {
+    font-family: "Newsreader Fallback";
+    src: local("Times New Roman");
+    font-weight: 400 500;
+    size-adjust: 105.42%;
+    ascent-override: 69.72%;
+    descent-override: 25.14%;
+    line-gap-override: 0.00%;
+}
+
+/* Newsreader — العناوين الصغيرة (600) */
+@font-face {
+    font-family: "Newsreader Fallback";
+    src: local("Times New Roman Bold");
+    font-weight: 600 700;
+    size-adjust: 99.07%;
+    ascent-override: 74.19%;
+    descent-override: 26.75%;
+    line-gap-override: 0.00%;
+}

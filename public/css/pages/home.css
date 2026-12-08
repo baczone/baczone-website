@@ -1,0 +1,442 @@
+/* =====================================================================
+   home.css — الصفحة الرئيسية (index.html)
+   الكروت المشتركة (course / faculty / book / review / CTA) في components.css
+   ===================================================================== */
+
+/* ---------- Hero ---------- */
+.hero {
+    padding-block: var(--space-6);
+    /* هالة لونية خفيفة ورا الـ hero (زي التصميم) — background مش عنصر، فمفيش overflow */
+    background:
+        radial-gradient(60% 70% at 50% -10%, var(--color-secondary-soft), transparent 70%),
+        var(--color-canvas);
+}
+
+.hero__grid {
+    display: grid;
+    grid-template-columns: 7fr 5fr;
+    align-items: center;
+    gap: var(--space-6);
+}
+
+.hero__content {
+    display: grid;
+    justify-items: start;
+    gap: var(--space-4);
+}
+
+.hero__pill {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-pill);
+    background-color: var(--color-surface-container);
+    color: var(--color-text-muted);
+    font-size: var(--text-label-sm);
+    font-weight: var(--weight-semibold);
+    letter-spacing: 0.04em;
+}
+
+.hero__pill-label {
+    color: var(--color-primary);
+    text-transform: uppercase;
+}
+
+.hero__pill-divider {
+    color: var(--color-accent);
+}
+
+.hero__pulse {
+    width: var(--space-2);
+    height: var(--space-2);
+    border-radius: 50%;
+    background-color: var(--color-primary);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    50% {
+        opacity: 0.35;
+    }
+}
+
+.hero__title em {
+    color: var(--color-primary);
+}
+
+.hero__lead {
+    max-width: 36rem;
+    color: var(--color-text-muted);
+    font-size: var(--text-body-lg);
+}
+
+.hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+}
+
+/* شريط عدد الطلاب (الرقم من SITE.stats.students) */
+.proof-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-top: var(--space-2);
+    padding: var(--space-2) var(--space-4) var(--space-2) var(--space-2);
+    border-radius: var(--radius-pill);
+    background-color: var(--color-surface-low);
+    box-shadow: var(--shadow-card);
+}
+
+.proof-pill__dots {
+    display: flex;
+    flex-shrink: 0;
+}
+
+.proof-pill__dot {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border: 2px solid var(--color-surface-low);
+    border-radius: 50%;
+    background-color: var(--color-surface-highest);
+    /* heading مش primary — الـ primary على الأزرق الفاتح ده تباينه 4.2:1 بس */
+    color: var(--color-heading);
+    /* أصغر من label-sm عشان "98%" تدخل جوه الدايرة */
+    font-size: 0.625rem;
+    font-weight: var(--weight-bold);
+    letter-spacing: -0.02em;
+}
+
+.proof-pill__dot + .proof-pill__dot {
+    margin-left: calc(-1 * var(--space-2));
+}
+
+.proof-pill__dot--rose {
+    background-color: var(--color-secondary);
+    color: var(--color-heading);
+}
+
+.proof-pill__dot--deep {
+    background-color: var(--color-surface-high);
+}
+
+.proof-pill__dot .icon {
+    font-size: 0.9375rem;
+}
+
+.proof-pill__text {
+    display: grid;
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+    line-height: var(--leading-body-sm);
+}
+
+.proof-pill__text strong {
+    color: var(--color-heading);
+    font-size: var(--text-label-md);
+}
+
+/* الصورة + الكروت العايمة.
+   الـ padding هنا هو اللي بيدّي مساحة للكروت العايمة تطلع برة الصورة
+   من غير ما تطلع برة الـ container (فمفيش scroll أفقي ومش محتاجين overflow: hidden) */
+.hero__visual {
+    position: relative;
+    padding: var(--space-4);
+}
+
+.hero__frame {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4 / 4.4;
+    border-radius: var(--radius-xl);
+    background-color: var(--color-surface-container);
+    box-shadow: var(--shadow-float);
+}
+
+/* <picture> حوالين الصورة (WebP + JPEG) لازم ياخد ارتفاع الإطار كله، وإلا الـ img
+   بتاخد ارتفاعها الطبيعي ونص الإطار يفضل فاضي */
+.hero__frame picture {
+    display: block;
+    height: 100%;
+}
+
+.hero__frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* تدرّج غامق تحت عشان الكلام يبان على الصورة */
+.hero__frame::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, var(--color-image-overlay), transparent 55%);
+}
+
+.hero__caption {
+    position: absolute;
+    right: var(--space-4);
+    /* أعلى من كارت عدد المدرسين العايم عشان الكلام ميتغطاش */
+    bottom: var(--space-6);
+    left: var(--space-4);
+    z-index: 1;
+    display: grid;
+    justify-items: start;
+    gap: var(--space-2);
+    color: var(--color-on-primary);
+}
+
+.hero__caption-tag {
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-md);
+    background-color: var(--color-on-dark-faint);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    font-size: var(--text-label-sm);
+    font-weight: var(--weight-semibold);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.hero__caption-text {
+    font-family: var(--font-serif);
+    font-size: var(--text-headline-sm);
+    line-height: var(--leading-headline-sm);
+    font-weight: var(--weight-semibold);
+}
+
+.float-stat {
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3);
+    border-radius: var(--radius-lg);
+    background-color: var(--color-surface-lowest);
+    box-shadow: var(--shadow-float);
+}
+
+.float-stat--top {
+    top: 0;
+    left: 0;
+}
+
+.float-stat--bottom {
+    right: 0;
+    bottom: 0;
+}
+
+.float-stat__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface-container);
+    color: var(--color-primary);
+}
+
+.float-stat__icon--rose {
+    background-color: var(--color-secondary);
+    color: var(--color-heading);
+}
+
+.float-stat__value {
+    display: block;
+    font-family: var(--font-serif);
+    font-size: var(--text-headline-md);
+    line-height: 1;
+    font-weight: var(--weight-medium);
+    color: var(--color-heading);
+}
+
+.float-stat__label {
+    display: block;
+    margin-top: var(--space-1);
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+}
+
+/* ---------- Grade cards ---------- */
+.grade-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--gutter);
+}
+
+.grade-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    overflow: hidden;
+    padding: var(--space-5) var(--space-4) var(--space-4);
+    background-color: var(--color-surface-lowest);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+    transition: box-shadow var(--duration-base);
+}
+
+.grade-card:hover {
+    box-shadow: var(--shadow-elevated);
+}
+
+/* ربع الدايرة الزخرفي فوق على اليمين */
+.grade-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 7rem;
+    height: 7rem;
+    border-bottom-left-radius: 100%;
+    background-color: var(--color-surface-container);
+    opacity: 0.5;
+    transition: transform var(--duration-base) var(--ease-out);
+    transform-origin: top right;
+}
+
+.grade-card:hover::before {
+    transform: scale(1.1);
+}
+
+.grade-card > * {
+    position: relative;
+}
+
+.grade-card--featured {
+    border-top: 4px solid var(--color-primary);
+    box-shadow: var(--shadow-elevated);
+}
+
+.grade-card--featured::before {
+    background-color: var(--color-secondary);
+    opacity: 0.7;
+}
+
+.grade-card__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: var(--space-3);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface-container);
+    color: var(--color-primary);
+}
+
+.grade-card--featured .grade-card__icon {
+    background-color: var(--color-secondary);
+    color: var(--color-heading);
+}
+
+.grade-card__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    color: var(--color-text-muted);
+    font-size: var(--text-label-sm);
+    font-weight: var(--weight-semibold);
+}
+
+.grade-card__title {
+    font-size: var(--text-headline-md);
+    line-height: var(--leading-headline-md);
+    font-weight: var(--weight-medium);
+}
+
+.grade-card__arabic {
+    color: var(--color-primary);
+    font-size: var(--text-title-md);
+    text-align: left;
+}
+
+.grade-card__desc {
+    margin-bottom: var(--space-3);
+    color: var(--color-text-muted);
+    font-size: var(--text-body-md);
+    line-height: var(--leading-body-md);
+}
+
+.grade-card__cta {
+    margin-top: auto;
+}
+
+/* ---------- Grids ---------- */
+.books-grid {
+    --card-min: 20rem;
+}
+
+.testimonials-grid {
+    --card-min: 18rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+    .hero__grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-5);
+    }
+
+    .hero__visual {
+        width: min(100%, 32rem);
+        margin-inline: auto;
+    }
+
+    .grade-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .hero {
+        padding-block: var(--space-5);
+    }
+
+    .hero__actions .btn {
+        flex: 1 1 100%;
+    }
+
+    .hero__visual {
+        padding: var(--space-3);
+    }
+
+    .hero__frame {
+        aspect-ratio: 4 / 4.6;
+    }
+
+    .hero__caption-text {
+        font-size: var(--text-title-md);
+        line-height: var(--leading-title-md);
+    }
+
+    .float-stat {
+        padding: var(--space-2);
+        gap: var(--space-2);
+    }
+
+    .float-stat__icon {
+        width: 2.25rem;
+        height: 2.25rem;
+    }
+
+    .float-stat__value {
+        font-size: var(--text-headline-sm);
+    }
+
+    .proof-pill {
+        border-radius: var(--radius-lg);
+    }
+}

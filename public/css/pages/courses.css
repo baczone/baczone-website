@@ -1,0 +1,14 @@
+/* =====================================================================
+   courses.css — صفحة الكورسات حسب السنة والمادة
+   أغلب الشكل جاي من components.css (page-intro / filter-panel /
+   teacher-card / unit-card / pagination / help-strip)
+   ===================================================================== */
+
+/* كارتين في الصف على الديسكتوب (الكارت عريض) */
+.teacher-results {
+    --card-min: 26rem;
+}
+
+.units-grid {
+    --card-min: 18rem;
+}
