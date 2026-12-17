@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Biology placeholder cover">
-<rect width="600" height="600" fill="#f3f2ff"/>
-<rect x="40" y="40" width="520" height="520" rx="24" fill="#fffdf6" stroke="rgba(148,154,177,0.35)" stroke-width="2"/>
-<rect x="40" y="40" width="520" height="10" rx="5" fill="#7c7e9d"/>
-<g fill="none" stroke="#7c7e9d" stroke-width="7" stroke-linecap="round"><path d="M250 150c0 60 100 80 100 200M350 150c0 60-100 80-100 200"/></g><g stroke="#4c5372" stroke-width="5" stroke-linecap="round"><path d="M262 185h76M276 215h48M276 285h48M262 315h76"/></g>
-<text x="300" y="440" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#4c5372">Biology</text>
-<text x="300" y="482" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" letter-spacing="4" fill="#6d7491">BACZONE PUBLICATIONS</text>
-</svg>
