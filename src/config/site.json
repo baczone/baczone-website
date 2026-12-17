@@ -1,0 +1,241 @@
+{
+  "site": {
+    "name": "BacZone",
+    "url": "https://mohamed-mansour-egy.github.io/baczone/",
+    "academicYear": "2025/2026",
+    "examYear": 2026,
+    "stats": {
+      "students": 45000,
+      "teachers": 120,
+      "successRate": 98,
+      "rating": 4.9,
+      "governorates": 27,
+      "cities": [
+        "Cairo",
+        "Alexandria",
+        "Mansoura",
+        "Giza"
+      ]
+    },
+    "contact": {
+      "phone": "+20 (2) 3345-9821",
+      "phoneHref": "tel:+20233459821",
+      "whatsapp": "https://wa.me/20233459821",
+      "telegram": "https://t.me/baczone",
+      "email": "support@baczone.eg",
+      "address": "Dokki, Giza & New Cairo, Egypt"
+    },
+    "coupon": {
+      "code": "THANAWYA2026",
+      "discount": 50
+    },
+    "deliveryFee": 35
+  },
+  "grades": {
+    "first": {
+      "label": "First Secondary",
+      "shortLabel": "1st Secondary",
+      "arabicLabel": "الصف الأول الثانوي",
+      "gradeNumber": 10,
+      "track": "General Secondary Foundation Track",
+      "icon": "menu_book",
+      "tagline": "Foundation Year",
+      "description": "Build bedrock mastery across sciences, languages, and modern problem-solving methods."
+    },
+    "second": {
+      "label": "Second Secondary",
+      "shortLabel": "2nd Secondary",
+      "arabicLabel": "الصف الثاني الثانوي",
+      "gradeNumber": 11,
+      "track": "Scientific & Literary Specialization Track",
+      "icon": "science",
+      "tagline": "Scientific & Literary",
+      "description": "Branch into your specialization: Pure Math & Applied Sciences, or Humanities & Literature."
+    },
+    "third": {
+      "label": "Third Secondary",
+      "shortLabel": "3rd Thanawya",
+      "arabicLabel": "الصف الثالث الثانوي",
+      "gradeNumber": 12,
+      "track": "Thanawya Amma National Exam Track",
+      "icon": "military_tech",
+      "tagline": "Exam Intensive",
+      "description": "The high-stakes national year: complete syllabus coverage, ministry-format drills, and mock exams."
+    }
+  },
+  "subjects": {
+    "Arabic": {
+      "label": "Arabic Language",
+      "shortLabel": "Arabic",
+      "arabicLabel": "اللغة العربية",
+      "icon": "history_edu"
+    },
+    "English": {
+      "label": "English Language",
+      "shortLabel": "English",
+      "arabicLabel": "اللغة الإنجليزية",
+      "icon": "translate"
+    },
+    "Maths": {
+      "label": "Mathematics",
+      "shortLabel": "Maths",
+      "arabicLabel": "الرياضيات",
+      "icon": "functions"
+    },
+    "Physics": {
+      "label": "Physics",
+      "shortLabel": "Physics",
+      "arabicLabel": "الفيزياء",
+      "icon": "bolt"
+    },
+    "Chemistry": {
+      "label": "Chemistry",
+      "shortLabel": "Chemistry",
+      "arabicLabel": "الكيمياء",
+      "icon": "science"
+    },
+    "Biology": {
+      "label": "Biology",
+      "shortLabel": "Biology",
+      "arabicLabel": "الأحياء",
+      "icon": "biotech"
+    }
+  },
+  "governorates": [
+    {
+      "name": "Cairo",
+      "arabic": "القاهرة",
+      "fast": true
+    },
+    {
+      "name": "Giza",
+      "arabic": "الجيزة",
+      "fast": true
+    },
+    {
+      "name": "Alexandria",
+      "arabic": "الإسكندرية",
+      "fast": true
+    },
+    {
+      "name": "Qalyubia",
+      "arabic": "القليوبية",
+      "fast": true
+    },
+    {
+      "name": "Dakahlia",
+      "arabic": "الدقهلية"
+    },
+    {
+      "name": "Sharqia",
+      "arabic": "الشرقية"
+    },
+    {
+      "name": "Gharbia",
+      "arabic": "الغربية"
+    },
+    {
+      "name": "Monufia",
+      "arabic": "المنوفية"
+    },
+    {
+      "name": "Beheira",
+      "arabic": "البحيرة"
+    },
+    {
+      "name": "Kafr El Sheikh",
+      "arabic": "كفر الشيخ"
+    },
+    {
+      "name": "Damietta",
+      "arabic": "دمياط"
+    },
+    {
+      "name": "Port Said",
+      "arabic": "بورسعيد"
+    },
+    {
+      "name": "Ismailia",
+      "arabic": "الإسماعيلية"
+    },
+    {
+      "name": "Suez",
+      "arabic": "السويس"
+    },
+    {
+      "name": "North Sinai",
+      "arabic": "شمال سيناء"
+    },
+    {
+      "name": "South Sinai",
+      "arabic": "جنوب سيناء"
+    },
+    {
+      "name": "Faiyum",
+      "arabic": "الفيوم"
+    },
+    {
+      "name": "Beni Suef",
+      "arabic": "بني سويف"
+    },
+    {
+      "name": "Minya",
+      "arabic": "المنيا"
+    },
+    {
+      "name": "Asyut",
+      "arabic": "أسيوط"
+    },
+    {
+      "name": "Sohag",
+      "arabic": "سوهاج"
+    },
+    {
+      "name": "Qena",
+      "arabic": "قنا"
+    },
+    {
+      "name": "Luxor",
+      "arabic": "الأقصر"
+    },
+    {
+      "name": "Aswan",
+      "arabic": "أسوان"
+    },
+    {
+      "name": "Red Sea",
+      "arabic": "البحر الأحمر"
+    },
+    {
+      "name": "New Valley",
+      "arabic": "الوادي الجديد"
+    },
+    {
+      "name": "Matrouh",
+      "arabic": "مطروح"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Mariam Tarek",
+      "city": "Giza Governorate",
+      "score": 97.4,
+      "teacherId": "sherif-el-sayed",
+      "text": "The systematic question banks and Dr. Sherif's organic chemistry breakdowns are the exact reason I felt calm entering the exam hall. I ended up scoring 97.4%."
+    },
+    {
+      "name": "Youssef Karim",
+      "city": "Cairo Governorate",
+      "score": 96.8,
+      "teacherId": "ahmed-samir",
+      "text": "No commuting, no wasted time in crowded tutoring centres. Having Mr. Ahmed Samir's maths lessons on demand meant I could revise every topic until it clicked."
+    },
+    {
+      "name": "Omar Hesham",
+      "city": "Alexandria",
+      "score": 98.2,
+      "teacherId": "mahmoud-shaker",
+      "text": "Arabic was always my weakest subject until Prof. Mahmoud Shaker's curriculum simplified Nahw into logical formulas. The mock exams matched the national exam pattern."
+    }
+  ]
+}

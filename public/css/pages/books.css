@@ -1,0 +1,119 @@
+/* =====================================================================
+   books.css — صفحة الكتب (books.html)
+   كارت الكتاب والفلاتر من components.css
+   ===================================================================== */
+
+.books-intro {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-4);
+    margin-top: var(--space-4);
+}
+
+.filter-panel__reset {
+    margin-left: auto;
+    color: var(--color-primary);
+    font-size: var(--text-label-md);
+    font-weight: var(--weight-semibold);
+}
+
+.filter-panel__reset:hover {
+    text-decoration: underline;
+}
+
+/* 3 كروت في الصف على الديسكتوب زي التصميم (6 في الصفحة = صفين كاملين) */
+.book-grid {
+    --card-min: 20rem;
+}
+
+/* ---------- Delivery ---------- */
+.delivery {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-5);
+    padding: var(--space-5);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-xl);
+    background: linear-gradient(135deg, var(--color-surface-low), var(--color-secondary-faint));
+}
+
+.delivery__text {
+    display: grid;
+    gap: var(--space-3);
+    color: var(--color-text-muted);
+    font-size: var(--text-body-md);
+    line-height: var(--leading-body-md);
+}
+
+.delivery__text .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+.delivery__text h2 {
+    font-size: var(--text-headline-md);
+    line-height: var(--leading-headline-md);
+}
+
+.delivery__tiles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-2);
+    list-style: none;
+    padding: 0;
+}
+
+.delivery__tile {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-1);
+    padding: var(--space-3) var(--space-2);
+    border-radius: var(--radius-lg);
+    background-color: var(--color-surface-lowest);
+    box-shadow: var(--shadow-card);
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+    line-height: var(--leading-body-sm);
+    text-align: center;
+}
+
+.delivery__tile strong {
+    color: var(--color-heading);
+    font-size: var(--text-label-lg);
+}
+
+.delivery__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-bottom: var(--space-1);
+    border-radius: 50%;
+    background-color: var(--color-secondary);
+    color: var(--color-heading);
+}
+
+@media (max-width: 1024px) {
+    .delivery {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .delivery {
+        padding: var(--space-4) var(--space-3);
+    }
+
+    .delivery__tiles {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .filter-panel__reset {
+        margin-left: 0;
+    }
+}

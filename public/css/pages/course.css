@@ -1,0 +1,504 @@
+/* =====================================================================
+   course.css — تفاصيل الكورس (course.html?id=)
+   الـ accordion / video-frame / modal / sticky-cta من components.css
+   ===================================================================== */
+
+/* ---------- Hero ---------- */
+.course-hero {
+    margin-top: var(--space-4);
+}
+
+.course-hero__main {
+    display: grid;
+    justify-items: start;
+    gap: var(--space-3);
+}
+
+.course-hero__title {
+    font-size: var(--text-headline-lg);
+    line-height: var(--leading-headline-lg);
+}
+
+.course-hero__arabic {
+    color: var(--color-primary);
+    font-size: var(--text-title-lg);
+}
+
+.course-hero__lead {
+    max-width: 42rem;
+    color: var(--color-text-muted);
+}
+
+.objectives {
+    width: 100%;
+    background-color: var(--color-surface-low);
+    box-shadow: none;
+}
+
+.objectives__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-2);
+}
+
+.objectives__list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-2);
+    list-style: none;
+    padding: 0;
+}
+
+.objectives__list li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-2);
+    padding: var(--space-3);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface-lowest);
+    color: var(--color-heading);
+    font-size: var(--text-body-sm);
+    font-weight: var(--weight-semibold);
+    line-height: var(--leading-body-sm);
+}
+
+.objectives__list .icon {
+    color: var(--color-primary);
+}
+
+.course-hero .spec-tiles {
+    width: 100%;
+}
+
+/* ---------- Purchase card ---------- */
+.purchase {
+    display: grid;
+    gap: var(--space-3);
+}
+
+.purchase .video-frame {
+    cursor: pointer;
+}
+
+.purchase__note {
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+}
+
+.purchase__actions {
+    display: grid;
+    gap: var(--space-2);
+}
+
+.addon {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-2);
+    padding: var(--space-3);
+    border: 1px dashed var(--color-border-strong);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+}
+
+.addon__check {
+    flex-shrink: 0;
+    width: 1.125rem;
+    height: 1.125rem;
+    margin-top: 2px;
+    accent-color: var(--color-primary);
+}
+
+.addon__text {
+    display: grid;
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+    line-height: var(--leading-body-sm);
+}
+
+.addon__text strong {
+    color: var(--color-heading);
+}
+
+.addon__text a {
+    color: var(--color-primary);
+    text-decoration: underline;
+}
+
+.ask-advisor {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-3);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface-low);
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+    line-height: var(--leading-body-sm);
+}
+
+.ask-advisor > .icon {
+    color: var(--color-primary);
+}
+
+.ask-advisor strong {
+    display: block;
+    color: var(--color-heading);
+}
+
+.ask-advisor:hover {
+    background-color: var(--color-surface-container);
+}
+
+/* ---------- Curriculum ---------- */
+.curriculum-stats {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: var(--space-2);
+}
+
+.curriculum-stats div {
+    display: flex;
+    flex-direction: column;
+    min-width: 4.5rem;
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface-lowest);
+    text-align: center;
+}
+
+.curriculum-stats dd {
+    order: -1;
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: var(--text-headline-sm);
+    color: var(--color-heading);
+}
+
+.curriculum-stats dt {
+    color: var(--color-text-muted);
+    font-size: var(--text-label-sm);
+}
+
+.curriculum-tools {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: var(--space-3);
+}
+
+.curriculum {
+    max-width: 56rem;
+}
+
+.preview-notice {
+    margin-top: var(--space-3);
+}
+
+/* ---------- Study room ---------- */
+.study-room {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+    background-color: var(--color-inverse-surface);
+    box-shadow: var(--shadow-float);
+}
+
+.study-room__player {
+    display: grid;
+    gap: var(--space-3);
+    padding: var(--space-4);
+    color: var(--color-on-primary);
+}
+
+.study-room__bar {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--text-label-md);
+    font-weight: var(--weight-semibold);
+}
+
+.study-room__video {
+    border-radius: var(--radius-md);
+}
+
+.study-room__progress {
+    background-color: var(--color-on-dark-faint);
+}
+
+.study-room__progress::-webkit-progress-bar {
+    background-color: var(--color-on-dark-faint);
+}
+
+.study-room__side {
+    padding: var(--space-4);
+    background-color: var(--color-surface-lowest);
+}
+
+.study-room__side .panel__subtitle:first-child {
+    margin-top: 0;
+}
+
+.study-room__list {
+    display: grid;
+    gap: var(--space-2);
+    list-style: none;
+    padding: 0;
+}
+
+.study-room__list li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-2);
+    padding: var(--space-2);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface-low);
+    color: var(--color-heading);
+    font-size: var(--text-body-sm);
+    font-weight: var(--weight-semibold);
+}
+
+.study-room__list .icon {
+    color: var(--color-primary);
+}
+
+.study-room__list small {
+    display: block;
+    color: var(--color-text-muted);
+    font-weight: var(--weight-regular);
+}
+
+/* ---------- Requirements + reviews ---------- */
+.course-bottom {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-5);
+}
+
+.course-bottom__title {
+    margin: var(--space-2) 0 var(--space-4);
+    font-size: var(--text-headline-md);
+    line-height: var(--leading-headline-md);
+}
+
+.course-bottom__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--space-3);
+}
+
+.requirements {
+    display: grid;
+    gap: var(--space-3);
+    list-style: none;
+    padding: 0;
+}
+
+.requirements li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-2);
+    color: var(--color-heading);
+    font-weight: var(--weight-semibold);
+}
+
+.requirements .icon {
+    color: var(--color-primary);
+}
+
+.guarantee {
+    display: flex;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+    padding: var(--space-4);
+    border-radius: var(--radius-lg);
+    background-color: var(--color-secondary-faint);
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+    line-height: var(--leading-body-sm);
+}
+
+.guarantee > .icon {
+    color: var(--color-primary);
+}
+
+.guarantee strong {
+    display: block;
+    margin-bottom: var(--space-1);
+    color: var(--color-heading);
+    font-size: var(--text-label-lg);
+}
+
+.rating-badge {
+    display: grid;
+    justify-items: center;
+    gap: 2px;
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-lg);
+    background-color: var(--color-surface-lowest);
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+}
+
+.rating-badge strong {
+    font-family: var(--font-serif);
+    font-size: var(--text-headline-md);
+    line-height: 1;
+    color: var(--color-heading);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+    .study-room,
+    .course-bottom {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .objectives__list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .curriculum-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+    }
+
+    .study-room__player,
+    .study-room__side {
+        padding: var(--space-3);
+    }
+}
+
+/* ---------- Month intro (الوصف + البوستر + لينك الفيديو) ---------- */
+.chapter-intro {
+    display: flex;
+    gap: var(--space-4);
+    align-items: flex-start;
+    margin-bottom: var(--space-3);
+}
+
+.chapter-intro__poster {
+    flex: 0 0 auto;
+    width: 15rem;
+    max-width: 42%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface-low);
+}
+
+.chapter-intro__text {
+    display: grid;
+    gap: var(--space-2);
+    justify-items: start;
+}
+
+.chapter-intro__desc {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: var(--text-body-md);
+}
+
+@media (max-width: 640px) {
+    .chapter-intro { flex-direction: column; }
+    .chapter-intro__poster { width: 100%; max-width: none; }
+}
+
+/* ---------- الدروس المدفوعة المقفولة + مشغّل الفيديو جوه الصفحة ---------- */
+.lesson--locked .lesson__title {
+    color: var(--color-text-muted);
+}
+
+.lesson--locked > .icon {
+    color: var(--color-text-muted);
+}
+
+button.link-arrow {
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.locked-note {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+    margin-top: var(--space-4);
+    padding: var(--space-3) var(--space-4);
+    border: 1px dashed var(--color-border-strong);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface-lowest);
+    color: var(--color-text-muted);
+    font-size: var(--text-body-sm);
+}
+
+.locked-note > .icon {
+    color: var(--color-accent);
+}
+
+.locked-note .btn {
+    margin-left: auto;
+}
+
+.video-embed {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    background-color: #0f1020;
+}
+
+.video-embed iframe,
+.video-embed video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* صورة بديلة بدل أيقونة الصورة المكسورة */
+.img-fallback {
+    display: inline-grid;
+    place-items: center;
+    background-color: var(--color-surface-low);
+    color: var(--color-text-muted);
+}
+
+.img-fallback .icon {
+    font-size: var(--icon-md);
+}
+
+.tp-user .img-fallback {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+}
+
+.tp-card__img.img-fallback {
+    aspect-ratio: 16 / 9;
+}
+
+.tp-hero .img-fallback {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 8px;
+}
+
+.tp-month__poster.img-fallback {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+}

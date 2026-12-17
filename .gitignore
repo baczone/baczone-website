@@ -1,0 +1,7 @@
+node_modules/
+private/uploads/covers/*
+private/uploads/id-cards/*
+!private/uploads/covers/.gitkeep
+!private/uploads/id-cards/.gitkeep
+npm-debug.log*
+.DS_Store
